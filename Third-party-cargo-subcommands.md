@@ -9,4 +9,3 @@ Known third-party subcommands
 Below is a list of known community-developed subcommands. Please add your own if it's intended and ready for general use.
 
 * [cargo-dot](https://github.com/maxsnew/cargo-dot) – generate graphs of a Cargo project's dependencies
-* [cargo-ls](http://github.com/jakub-/cargo-ls) – list the dependency tree of a package
