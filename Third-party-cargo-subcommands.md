@@ -9,6 +9,6 @@ Known third-party subcommands
 Below is a list of known community-developed subcommands. Please add your own if it's intended and ready for general use.
 
 * [cargo-dot](https://github.com/maxsnew/cargo-dot) – generate graphs of a Cargo project's dependencies
-* [cargo-outdated](https://github.com/kbknapp/cargo-outdated): A cargo subcommand for displaying when Rust dependencies are out of date
-* [cargo-check](https://github.com/rsolomo/cargo-check): This is a wrapper around `cargo rustc -- -Zno-trans`. It can be helpful for running a faster compile if you only need correctness checks.
-* [cargo-edit](https://github.com/killercup/cargo-edit): A utility for adding cargo dependencies from the command line. (Can also list dependencies as tree)
+* [cargo-outdated](https://github.com/kbknapp/cargo-outdated) – A cargo subcommand for displaying when Rust dependencies are out of date
+* [cargo-check](https://github.com/rsolomo/cargo-check) – This is a wrapper around `cargo rustc -- -Zno-trans`. It can be helpful for running a faster compile if you only need correctness checks.
+* [cargo-edit](https://github.com/killercup/cargo-edit) – A utility for adding cargo dependencies from the command line. (Can also list dependencies as tree)
