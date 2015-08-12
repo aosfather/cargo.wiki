@@ -1,1 +1,1 @@
-Welcome to the cargo wiki!
+[中文说明](说明)
